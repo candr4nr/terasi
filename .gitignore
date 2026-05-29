@@ -1,0 +1,12 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Code editor configs
+.vscode/
+.idea/
+
+# Crash logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
